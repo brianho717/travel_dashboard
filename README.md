@@ -20,3 +20,15 @@ npm run fetch-traffic  # 同步 7 城市官方實時交通與車站看板至 pub
 npm run dev            # 啟動本機開發伺服器
 npm run build          # 型別檢查與正式建置
 ```
+
+## 部署至 Cloudflare Pages（含每小時自動同步交通）
+
+1. 在 Cloudflare Dashboard 進入 **Workers & Pages → Create → Pages → Connect to Git**，選擇 `brianho717/travel_dashboard`：
+   - **Production branch**：`main`
+   - **Build command**：`npm run fetch-traffic && npm run build`
+   - **Build output directory**：`dist`
+   - **Environment variable**：`NODE_VERSION = 22`
+2. 啟用每小時自動同步實時交通：
+   - 在 Cloudflare Pages 的 **Settings → Builds & deployments → Deploy hooks** 新增一個 Hook（分支選 `main`）並複製 URL。
+   - 在 GitHub Repository 的 **Settings → Secrets and variables → Actions → New repository secret** 新增名為 `CF_DEPLOY_HOOK` 的 Secret 並貼上該 URL。
+   - 之後 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) 的每小時排程（`0 * * * *`）與手動執行（`workflow_dispatch`）皆會自動觸發 Cloudflare Pages 重新抓取交通資料並部署；一般 `git push` 則由 Cloudflare Git 整合直接建置，不會重複觸發。

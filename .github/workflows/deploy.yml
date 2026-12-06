@@ -57,3 +57,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  trigger-cloudflare-pages:
+    # Only trigger via Deploy Hook on hourly schedule or manual dispatch
+    # (regular git pushes already trigger Cloudflare Pages directly via Git integration)
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare Pages Deploy Hook
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$CF_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$CF_DEPLOY_HOOK"
+            echo ""
+            echo "Triggered Cloudflare Pages hourly traffic rebuild."
+          else
+            echo "CF_DEPLOY_HOOK secret is not configured yet — skipping Cloudflare Pages trigger."
+          fi
