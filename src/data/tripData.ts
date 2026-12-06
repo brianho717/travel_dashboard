@@ -34,6 +34,7 @@ export const CITIES: CityConfig[] = [
       { amount: 15000, label: '溫泉 / 門票' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-09`, end: `${TRIP_YEAR}-12-11`, label: '12/9 – 12/11' }],
+    liveMapUrl: 'https://www.google.com/maps/@47.4979,19.0402,13z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'Budapest-Keleti（東站）/ BUD 機場 100E 巴士',
       transitApp: 'BudapestGO（支援購買 24h / 72h 交通券與 100E 機場直達票）',
@@ -47,11 +48,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112', medical: '112 / 104', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '布達佩斯 繁中旅遊新聞', url: 'https://news.google.com/search?q=布達佩斯+旅遊+OR+天氣&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Daily News Hungary (EN)', url: 'https://dailynewshungary.com/', tag: 'news-en' },
-      { label: 'BKK 即時交通異動', url: 'https://bkk.hu/en/bkk-info/', tag: 'transit' },
-      { label: 'HungaroMet 天氣警報', url: 'https://www.met.hu/en/idojaras/', tag: 'weather' },
+    trafficLinks: [
+      { label: 'BKK 地鐵/電車即時異常', url: 'https://bkk.hu/en/bkk-info/', tag: 'metro' },
+      { label: 'MÁV 匈牙利國鐵實時地圖', url: 'https://vonatinfo.mav-start.hu/', tag: 'rail' },
+      { label: 'BUD 機場實時航班抵達', url: 'https://www.bud.hu/en/passengers/flight_and_travel_information/flights/arrivals', tag: 'airport' },
+      { label: 'BudapestGO 實時路線規劃', url: 'https://go.bkk.hu/', tag: 'map' },
     ],
     starterTodos: [
       '購買 100E 機場巴士或 BudapestGO 48/72 小時票',
@@ -80,6 +81,7 @@ export const CITIES: CityConfig[] = [
       { amount: 50, label: '皇宮門票 / 手信' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-11`, end: `${TRIP_YEAR}-12-13`, label: '12/11 – 12/13' }],
+    liveMapUrl: 'https://www.google.com/maps/@48.2082,16.3738,13z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'Wien Hbf（維也納中央車站）',
       transitApp: 'WienMobil（地鐵 U-Bahn / 電車電子票）& ÖBB Scotty',
@@ -93,11 +95,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112 / 133', medical: '112 / 144', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '維也納 繁中旅遊新聞', url: 'https://news.google.com/search?q=維也納+奧地利+旅遊+OR+天氣&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Vienna News (Google EN)', url: 'https://news.google.com/search?q=Vienna+Austria+news+OR+weather+OR+transit&hl=en-US&gl=US&ceid=US:en', tag: 'news-en' },
-      { label: 'Wiener Linien 地鐵狀態', url: 'https://www.wienerlinien.at/web/wl-en', tag: 'transit' },
-      { label: 'ÖBB 鐵路即時異動', url: 'https://fahrplan.oebb.at/webapp/', tag: 'transit' },
+    trafficLinks: [
+      { label: 'Wiener Linien 地鐵即時異常', url: 'https://www.wienerlinien.at/web/wl-en', tag: 'metro' },
+      { label: 'ÖBB Scotty 實時班次查詢', url: 'https://fahrplan.oebb.at/webapp/', tag: 'rail' },
+      { label: 'ÖBB 奧地利全線異常通告', url: 'https://streckeninfo.oebb.at/en', tag: 'rail' },
+      { label: 'Wien Hbf 實時列車雷達', url: 'https://zugradar.oebb.at/bin/help.exe/en?tpl=livefahrplan', tag: 'map' },
     ],
     starterTodos: [
       '預備少量 €5 / €10 現金應付聖誕市集熱紅酒杯按金',
@@ -126,6 +128,7 @@ export const CITIES: CityConfig[] = [
       { amount: 45, label: '鹽礦 / 纜車套票' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-12`, end: `${TRIP_YEAR}-12-12`, label: '12/12 一日團' }],
+    liveMapUrl: 'https://www.google.com/maps/@47.5622,13.6493,12z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'Hallstatt Lahn 巴士落客區（維也納一日團）',
       transitApp: 'ÖBB Scotty / 當地湖區步行（小鎮全程步行約 20 分鐘）',
@@ -139,10 +142,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112 / 133', medical: '112 / 144', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '哈爾施塔特 繁中資訊', url: 'https://news.google.com/search?q=哈爾施塔特+奧地利+天氣+OR+旅遊&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Hallstatt Weather & Alpine Alerts', url: 'https://news.google.com/search?q=Hallstatt+Salzkammergut+weather+OR+snow&hl=en-US&gl=US&ceid=US:en', tag: 'news-en' },
-      { label: 'GeoSphere Austria 山區警報', url: 'https://warnungen.zamg.ac.at/wsapp/en/alle/heute/', tag: 'weather' },
+    trafficLinks: [
+      { label: 'ASFINAG 奧地利公路即時路況', url: 'https://www.asfinag.at/en/traffic-info/', tag: 'map' },
+      { label: 'ÖBB 湖區鐵路實時通告', url: 'https://streckeninfo.oebb.at/en', tag: 'rail' },
+      { label: 'Hallstatt 渡輪班表', url: 'https://www.hallstattschifffahrt.at/en/', tag: 'bus' },
+      { label: 'Salzwelten 纜車開放狀態', url: 'https://www.salzwelten.at/en/hallstatt', tag: 'metro' },
     ],
     starterTodos: [
       '12/12 一日團帶防滑鞋、手套、頸巾、暖包與行動電源',
@@ -171,6 +175,7 @@ export const CITIES: CityConfig[] = [
       { amount: 1000, label: '城堡聯票 / 購物' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-13`, end: `${TRIP_YEAR}-12-15`, label: '12/13 – 12/15' }],
+    liveMapUrl: 'https://www.google.com/maps/@50.0755,14.4378,13z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'Praha hl.n.（中央車站）/ ÚAN Florenc 巴士總站',
       transitApp: 'PID Lítačka（布拉格地鐵、電車、巴士一 App 搞定）',
@@ -184,11 +189,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112 / 158', medical: '112 / 155', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '布拉格 繁中旅遊新聞', url: 'https://news.google.com/search?q=布拉格+捷克+旅遊+OR+天氣&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Expats.cz / Prague Morning (EN)', url: 'https://www.expats.cz/czech-news', tag: 'news-en' },
-      { label: 'DPP 布拉格即時交通', url: 'https://www.dpp.cz/en/restrictions-and-emergencies', tag: 'transit' },
-      { label: 'ČD 捷克國鐵即時狀態', url: 'https://www.cd.cz/en/', tag: 'transit' },
+    trafficLinks: [
+      { label: 'DPP 地鐵/電車即時突發異常', url: 'https://www.dpp.cz/en/restrictions-and-emergencies', tag: 'metro' },
+      { label: 'PID 布拉格即時車輛位置圖', url: 'https://mapa.pid.cz/?lang=en', tag: 'map' },
+      { label: 'ČD 捷克國鐵即時班次', url: 'https://www.cd.cz/en/', tag: 'rail' },
+      { label: 'FlixBus 巴士實時追蹤', url: 'https://www.flixbus.com/track', tag: 'bus' },
     ],
     starterTodos: [
       '下載 PID Lítačka 並綁定付款卡片',
@@ -217,6 +222,7 @@ export const CITIES: CityConfig[] = [
       { amount: 30, label: '百年香腸老店正餐' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-15`, end: `${TRIP_YEAR}-12-16`, label: '12/15 – 12/16' }],
+    liveMapUrl: 'https://www.google.com/maps/@49.4521,11.0767,13z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'Nürnberg ZOB（巴士站）& Nürnberg Hbf（中央火車站，步行 3 分鐘）',
       transitApp: 'DB Navigator & VGN Fahrplan（舊城區基本全步行可達）',
@@ -230,11 +236,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112 / 110', medical: '112', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '紐倫堡 繁中旅遊資訊', url: 'https://news.google.com/search?q=紐倫堡+聖誕市集+OR+德國+鐵路&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Germany / Bavaria News (EN)', url: 'https://news.google.com/search?q=Nuremberg+OR+Bavaria+news+OR+DB+train+weather&hl=en-US&gl=US&ceid=US:en', tag: 'news-en' },
-      { label: 'DB 德鐵即時誤點/月台', url: 'https://www.bahn.de/en', tag: 'transit' },
-      { label: 'DWD 德國天氣警報', url: 'https://www.dwd.de/EN/weather/warnings_current/warnings_node.html', tag: 'weather' },
+    trafficLinks: [
+      { label: 'Nürnberg Hbf 實時月台看板', url: 'https://www.bahnhof.de/en/nuernberg-hbf/departure', tag: 'rail' },
+      { label: 'DB 德鐵實時誤點查詢', url: 'https://www.bahn.de/en', tag: 'rail' },
+      { label: 'VAG / VGN 紐倫堡地鐵狀態', url: 'https://www.vgn.de/en/', tag: 'metro' },
+      { label: 'FlixBus 實時到達追蹤', url: 'https://www.flixbus.com/track', tag: 'bus' },
     ],
     starterTodos: [
       '備妥歐元現金逛 Nürnberger Christkindlesmarkt',
@@ -263,6 +269,7 @@ export const CITIES: CityConfig[] = [
       { amount: 60, label: '新天鵝堡 / 購物' },
     ],
     defaultStays: [{ start: `${TRIP_YEAR}-12-16`, end: `${TRIP_YEAR}-12-19`, label: '12/16 – 12/19' }],
+    liveMapUrl: 'https://www.google.com/maps/@48.1351,11.5820,12z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'München Hbf（中央車站）/ MUC 機場 S1・S8 輕軌',
       transitApp: 'MVGO / MVV-App & DB Navigator',
@@ -276,11 +283,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '112 / 110', medical: '112', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '慕尼黑 繁中旅遊新聞', url: 'https://news.google.com/search?q=慕尼黑+德國+天氣+OR+旅遊+OR+機場&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Munich Local News (EN)', url: 'https://news.google.com/search?q=Munich+weather+OR+airport+OR+MVV+news&hl=en-US&gl=US&ceid=US:en', tag: 'news-en' },
-      { label: 'MVG / S-Bahn 慕尼黑交通', url: 'https://www.mvg.de/verbindungen.html', tag: 'transit' },
-      { label: 'MUC 慕尼黑機場航班資訊', url: 'https://www.munich-airport.com/flightsearch', tag: 'transit' },
+    trafficLinks: [
+      { label: 'MVG 地鐵/輕軌即時異常', url: 'https://www.mvg.de/verbindungen.html', tag: 'metro' },
+      { label: 'S-Bahn 慕尼黑（含機場線 S1/S8）', url: 'https://www.s-bahn-muenchen.de/fahren/betriebslage', tag: 'rail' },
+      { label: 'München Hbf 實時出發看板', url: 'https://www.bahnhof.de/en/muenchen-hbf/departure', tag: 'rail' },
+      { label: 'MUC 慕尼黑機場航班狀態', url: 'https://www.munich-airport.com/flightsearch', tag: 'airport' },
     ],
     starterTodos: [
       '整理整趟歐盟（匈牙利／奧地利／捷克／德國）退稅單據，於 12/19 MUC 機場統一退稅',
@@ -312,6 +319,7 @@ export const CITIES: CityConfig[] = [
       { start: `${TRIP_YEAR}-12-09`, end: `${TRIP_YEAR}-12-09`, label: '12/9 去程轉機' },
       { start: `${TRIP_YEAR}-12-19`, end: `${TRIP_YEAR}-12-20`, label: '12/19 – 12/20 回程' },
     ],
+    liveMapUrl: 'https://www.google.com/maps/@25.2048,55.2708,12z/data=!5m1!1e1',
     cheatSheet: {
       stationName: 'DXB 杜拜國際機場 Terminal 3（阿聯酋航空主場）',
       transitApp: 'RTA Dubai / Careem（叫車比價好用）& Uber',
@@ -325,11 +333,11 @@ export const CITIES: CityConfig[] = [
       },
       emergency: { police: '999', medical: '998', hkHotline: '+852 1868' },
     },
-    quickLinks: [
-      { label: '杜拜 繁中旅遊新聞', url: 'https://news.google.com/search?q=杜拜+旅遊+OR+阿聯酋航空+OR+天氣&hl=zh-HK&gl=HK&ceid=HK:zh-Hant', tag: 'news-zh' },
-      { label: 'Gulf News / Khaleej Times (EN)', url: 'https://gulfnews.com/uae', tag: 'news-en' },
-      { label: 'DXB 杜拜機場即時航班', url: 'https://www.dubaiairports.ae/flight-status', tag: 'transit' },
-      { label: 'Emirates 航班狀態', url: 'https://www.emirates.com/hk/chinese/manage-booking/flight-status/', tag: 'transit' },
+    trafficLinks: [
+      { label: 'DXB 杜拜機場實時航班', url: 'https://www.dubaiairports.ae/flight-status', tag: 'airport' },
+      { label: 'Emirates 航班即時動態', url: 'https://www.emirates.com/hk/chinese/manage-booking/flight-status/', tag: 'airport' },
+      { label: 'RTA 杜拜地鐵及交通規劃', url: 'https://www.rta.ae/wps/portal/rta/ae/public-transport', tag: 'metro' },
+      { label: 'RTA 官方即時路況 (@rta_dubai)', url: 'https://x.com/rta_dubai', tag: 'map' },
     ],
     starterTodos: [
       '12/9 轉機 EK381 → EK111：預先在 Emirates App 查看登機閘口 (Concourse A/B/C)',
@@ -399,8 +407,8 @@ export const INITIAL_TRANSPORT_LEGS: TransportLeg[] = [
     to: '哈爾施塔特 Hallstatt',
     cityId: 'hallstatt',
     notes: '山區較冷且日落早（約 16:15），穿防滑靴與帶少量歐元硬幣',
-    statusLabel: '奧地利山區天氣警報',
-    statusUrl: 'https://warnungen.zamg.ac.at/wsapp/en/alle/heute/',
+    statusLabel: '奧地利公路即時路況',
+    statusUrl: 'https://www.asfinag.at/en/traffic-info/',
   },
   {
     id: 'leg-rj256',
@@ -486,10 +494,6 @@ export function getCityById(id: CityId): CityConfig {
   return CITIES.find((c) => c.id === id) ?? CITIES[0];
 }
 
-/**
- * Determine which city matches today's date (in Europe/Vienna or Hong Kong date)
- * using the user's potentially customized stays map.
- */
 export function detectActiveCityForDate(
   dateStr: string,
   customStays?: Record<CityId, { start: string; end: string; label: string }[]>,
@@ -514,7 +518,6 @@ export function detectActiveCityForDate(
     return { cityId: 'dubai', status: 'after', daysUntilStart: 0 };
   }
 
-  // Exact day-trip priority (Hallstatt on 12/12)
   const priorityOrder: CityId[] = [
     'hallstatt',
     'budapest',

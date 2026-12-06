@@ -1,0 +1,1092 @@
+{
+  "updatedAt": "2026-12-06T16:57:36.161Z",
+  "source": "official-transit-sync",
+  "cities": {
+    "budapest": {
+      "statusLevel": "caution",
+      "statusLabelZh": "部分施工或輕微延誤",
+      "liveFeedNote": "ÖBB 跨國鐵路實時看板（Budapest-Keleti）＋ BKK／MÁV 交通動態",
+      "stationName": "Budapest-Keleti",
+      "departures": [
+        {
+          "id": "QPJ_1t8WnTku",
+          "time": "17:47",
+          "line": "IC",
+          "destination": "Budapest-Déli",
+          "platform": "—",
+          "delayMin": 10,
+          "status": "delayed",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "EOsPRZIwGtir",
+          "time": "17:56",
+          "line": "E",
+          "destination": "Budapest-Nyugati",
+          "platform": "—",
+          "delayMin": 8,
+          "status": "delayed",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "G3yCeLB8YBB_",
+          "time": "17:57",
+          "line": "R",
+          "destination": "Budapest-Déli",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "0a7LYFs3tqor",
+          "time": "17:57",
+          "line": "R",
+          "destination": "Pusztaszabolcs",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "NDc8pQYPlDpk",
+          "time": "17:57",
+          "line": "IC",
+          "destination": "Szeged",
+          "platform": "—",
+          "delayMin": 1,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "qrzfHapSpdT-",
+          "time": "18:00",
+          "line": "IR",
+          "destination": "Eger(HU)",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "rBPXBHfAj0zp",
+          "time": "18:00",
+          "line": "R",
+          "destination": "Vac",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "xAVJ7fncys9L",
+          "time": "18:00",
+          "line": "R",
+          "destination": "Cegled",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "aJPq3ljMGMah",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: München Hbf Gl.5-10 - Budapest-Keleti",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:30.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "67G2M2Fx63rF",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Budapest-Keleti - München Hbf",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:01.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "OlWAcJ88GYaI",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Wien Hbf (Bahnsteige 3-12) - Budapest-Keleti",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-11-24T09:35:46.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "asf3AOpXjjjD",
+          "title": "JD Vance stays an extra day in Hungary, Budapest Airport-area closures expected on Thursday",
+          "summary": "即時交通動態來源：Daily News Hungary",
+          "lines": [
+            "BKK / MÁV"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Daily News Hungary",
+          "updatedAt": "2026-04-08T07:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50S29HS28wVlVqTXZYeGRCMnRScnh0c21SUzBJSDJwU2R5dmRjQ2YwdGpNSjVzX1k2d0c1bVlHWTluUmczQkdBb29FUWNySFA1TnlrczZPVi14MDZ5UlVKeDhZdnE0S0NMZVR1WFdRMUt0N1o5UVY0?oc=5"
+        },
+        {
+          "id": "QnpfRNp-aUnK",
+          "title": "Budapest Airport Overcomes Operational Difficulties Caused by Snow and Freezing Rain",
+          "summary": "即時交通動態來源：Hungary Today",
+          "lines": [
+            "BKK / MÁV"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Hungary Today",
+          "updatedAt": "2026-01-14T08:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjdEQWpnWUR6R0VDODJNYy1TYW9TSXJHQVVFdk55ZVBoUHE3VXNIOEJzb290U292OEdWUGtHa1dhX1VBMGlMemRCMncwazBUeUxhNVU3TDhlLWdST2dESFFMT1RSb1hLXzlFSjNqQWdwemdvSUs4akZFZmpLU3E2enNLUUM1OVNkd2Q3YTdEUGxUbFppTDNFTERwV0RYOGZheW1YQlRiQW5BOUhjQWc?oc=5"
+        },
+        {
+          "id": "dqVqC2sQFXF2",
+          "title": "Serious delays on key Hungarian rail lines to Lake Balaton and Vienna",
+          "summary": "即時交通動態來源：Daily News Hungary",
+          "lines": [
+            "BKK / MÁV"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Daily News Hungary",
+          "updatedAt": "2026-06-22T07:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWUJIWDJfS3BkYkVyVE9NWng0YTlVV1BXRWJzcDJVZEthOXBPVkhEQXJObWxzUThFZWZraXRFZ2dESnJ6a21lWlZEeXY2aXJHYzNQQkZyVlhtM2FZQ2pkanp2eGQ1Rm12OUJ5eVR5aHI2aGN0MUZCR0NVQ2w?oc=5"
+        },
+        {
+          "id": "467Pe-2kt3Ly",
+          "title": "BKK adjusts public transport services to late-night flight arrivals",
+          "summary": "即時交通動態來源：BKK",
+          "lines": [
+            "BKK / MÁV"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "BKK",
+          "updatedAt": "2026-01-13T08:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUEtaldJa0VXRUxWaDkxeTdvTlYzWENqX3d4UE1ycUt6eDZwV2ZYb3hkRFE1UnJsZWV4ZVgtY3NuYWxyNERHTWNPU09oVzBGNGFtUDYtLWJNbm9PakJsSnNUYUhxWlM0WmY0NENGbjNNYUszT1hJRFdDLUxFMFBfNzljRjJXV08tQVU0VEtsT2w3UWtpZDNuQU0wTWx1VmdmQlRMQUlVa1M?oc=5"
+        },
+        {
+          "id": "-gHDI0zrXGfD",
+          "title": "Slow start for upgraded Budapest - Belgrade main line",
+          "summary": "即時交通動態來源：International Railway Journal",
+          "lines": [
+            "BKK / MÁV"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "International Railway Journal",
+          "updatedAt": "2026-03-10T12:17:01.000Z",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHFjNDdtb2EtaXRxYXdJaUJrOWxnRjE3S19jUkljQkw1enBrUm9RbXF2YTBkcXdOcWlyT3c5OWpPcjZMSWQzZXNrVDBpRVRyQzcxam9Ia3hqcThCWTd0ZE9WcWVJZnkxSGpDUER3NGxiTTg1VlNGV1Y1d3Y2OS1vTDZzMjFQZzlmVjhiUk5rdlowVVk?oc=5"
+        }
+      ]
+    },
+    "vienna": {
+      "statusLevel": "caution",
+      "statusLabelZh": "部分施工或輕微延誤",
+      "liveFeedNote": "Wiener Linien 官方實時異常 ＋ ÖBB 維也納中央車站實時看板",
+      "stationName": "Wien Hbf (Bahnsteige 3-12)",
+      "departures": [
+        {
+          "id": "Qag07xq42DxV",
+          "time": "17:57",
+          "line": "IC",
+          "destination": "Salzburg Hbf",
+          "platform": "7C-E",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "dqfXL-4H0sK3",
+          "time": "17:58",
+          "line": "S",
+          "destination": "Wien Aspern Nord Bahnhst",
+          "platform": "3",
+          "delayMin": 1,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "ruDWR-qLw_E3",
+          "time": "17:59",
+          "line": "REX",
+          "destination": "Wr.Neustadt Hbf",
+          "platform": "3",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "pWoIlFrQyUMc",
+          "time": "18:02",
+          "line": "REX",
+          "destination": "Breclav",
+          "platform": "4A-B",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "26kngzPwIypd",
+          "time": "18:03",
+          "line": "S",
+          "destination": "Wr.Neustadt Hbf",
+          "platform": "3",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "82OlSWhJHxqt",
+          "time": "18:10",
+          "line": "EC",
+          "destination": "Katowice",
+          "platform": "11C-E",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "t5I8nl96fprc",
+          "time": "18:11",
+          "line": "S",
+          "destination": "Wampersdorf Bahnhof",
+          "platform": "6A-B",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "DXRrgkUeSGea",
+          "time": "18:12",
+          "line": "S",
+          "destination": "Mödling Bahnhof",
+          "platform": "3",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "EWB_hTIW26QL",
+          "title": "25, 26, 27: Gleisbauarbeiten",
+          "summary": "Linie 25: Betrieb nur zwischen Aspern, Oberdorfstraße und Josef-Baumann-Gasse. Weiterfahrt über Linie 27 bis Aspern Nord S U. Linie 26: Betrieb nur zwischen Hausfeldstraße U und Josef-Baumann-Gasse. Weiterfahrt nach Kagr",
+          "lines": [
+            "25",
+            "26",
+            "27"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Wiener Linien 官方實時",
+          "updatedAt": "2026-09-14T04:30:00.000+0200",
+          "link": "https://www.wienerlinien.at/web/wl-en"
+        },
+        {
+          "id": "6jZFlvHZ6CIb",
+          "title": "26E: Gleisbauarbeiten",
+          "summary": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U könne",
+          "lines": [
+            "26E"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Wiener Linien 官方實時",
+          "updatedAt": "2026-09-25T08:55:00.000+0200",
+          "link": "https://www.wienerlinien.at/web/wl-en"
+        },
+        {
+          "id": "XSafvp7w1KUp",
+          "title": "U4: Schadhaftes Fahrzeug",
+          "summary": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "lines": [
+            "U4"
+          ],
+          "severity": "medium",
+          "mode": "metro",
+          "source": "Wiener Linien 官方實時",
+          "updatedAt": "2026-12-06T15:19:00.000+0100",
+          "link": "https://www.wienerlinien.at/web/wl-en"
+        },
+        {
+          "id": "2l9Kn1Ttqj9s",
+          "title": "Bauarbeiten Einstieg Leberstraße vor S-Bahn-Gebäude",
+          "summary": "Bauarbeiten Einstieg Leberstraße vor S-Bahn-Gebäude",
+          "lines": [
+            "74A"
+          ],
+          "severity": "high",
+          "mode": "metro",
+          "source": "Wiener Linien 官方實時",
+          "updatedAt": "2026-12-03T00:00:21.000+0100",
+          "link": "https://www.wienerlinien.at/web/wl-en"
+        },
+        {
+          "id": "EkFFxo0kPndf",
+          "title": "Bauarbeiten Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+          "summary": "Bauarbeiten Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+          "lines": [
+            "37A"
+          ],
+          "severity": "high",
+          "mode": "metro",
+          "source": "Wiener Linien 官方實時",
+          "updatedAt": "2026-12-03T00:00:21.000+0100",
+          "link": "https://www.wienerlinien.at/web/wl-en"
+        },
+        {
+          "id": "Cn1IpB66kfMZ",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Verona Porta Nuova - Bologna Centrale",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:56:35.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "cOkDl3RLFGP8",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Zürich HB - Wien Hbf (Bahnsteige 3-12)",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:59.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "aJPq3ljMGMah",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: München Hbf Gl.5-10 - Budapest-Keleti",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:30.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "67G2M2Fx63rF",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Budapest-Keleti - München Hbf",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:01.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        }
+      ]
+    },
+    "hallstatt": {
+      "statusLevel": "caution",
+      "statusLabelZh": "部分施工或輕微延誤",
+      "liveFeedNote": "ÖBB 哈爾施塔特站實時班次 ＋ 薩爾茨卡默古特山區鐵路通告",
+      "stationName": "Hallstatt Bahnhst [Hallstätter See Ostufer]",
+      "departures": [
+        {
+          "id": "xrtByRuvkFmq",
+          "time": "18:07",
+          "line": "R",
+          "destination": "Attnang-Puchheim Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "lwV92uxyb8Pf",
+          "time": "18:25",
+          "line": "REX",
+          "destination": "Selzthal Bahnhof",
+          "platform": "1",
+          "delayMin": 4,
+          "status": "delayed",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "_4rbbIeVwGLJ",
+          "time": "07:14",
+          "line": "REX",
+          "destination": "Attnang-Puchheim Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "cOx6PsXmH-7S",
+          "time": "07:31",
+          "line": "R",
+          "destination": "Bad Aussee Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "AQn0i_TQQVws",
+          "time": "08:25",
+          "line": "REX",
+          "destination": "Selzthal Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "lDr7_yewK6FM",
+          "time": "08:31",
+          "line": "REX",
+          "destination": "Attnang-Puchheim Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "iFmU0PFDQ1tU",
+          "time": "09:32",
+          "line": "REX",
+          "destination": "Attnang-Puchheim Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "oBNXiisjKbDw",
+          "time": "09:49",
+          "line": "R",
+          "destination": "Obertraun Dachsteinhöhlen Bahnhof",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "Cn1IpB66kfMZ",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Verona Porta Nuova - Bologna Centrale",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:56:35.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "cOkDl3RLFGP8",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Zürich HB - Wien Hbf (Bahnsteige 3-12)",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:59.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        }
+      ]
+    },
+    "prague": {
+      "statusLevel": "normal",
+      "statusLabelZh": "整體運作大致順暢",
+      "liveFeedNote": "PID 布拉格官方交通局實時通告 ＋ Praha hl.n. 鐵路實時看板",
+      "stationName": "Praha hl.n.",
+      "departures": [
+        {
+          "id": "r2ProA8nIVUs",
+          "time": "17:58",
+          "line": "R",
+          "destination": "Brno hl.n.",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "NYk9HClRiqTr",
+          "time": "17:59",
+          "line": "R",
+          "destination": "Praha-Vrsovice",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "ClmLnFCX1mjL",
+          "time": "18:00",
+          "line": "ES",
+          "destination": "Bruxelles Midi",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "TPM_BHDUahGC",
+          "time": "18:01",
+          "line": "RGJ",
+          "destination": "Brno hl.n.",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "O0YfpYG5bUgB",
+          "time": "18:04",
+          "line": "R",
+          "destination": "Brno hl.n.",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "Vzv5TDtDgkEc",
+          "time": "18:05",
+          "line": "R",
+          "destination": "Klatovy",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "31Vm80Vlilp3",
+          "time": "18:08",
+          "line": "IC",
+          "destination": "Jablunkov-Navsi",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        },
+        {
+          "id": "8WJxitdXbUgk",
+          "time": "18:10",
+          "line": "Os",
+          "destination": "Kolin(CZ)",
+          "platform": "—",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "ÖBB / European Rail"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "J5a3sPS35jS0",
+          "title": "The Petřín funicular resumes service with new cabins on Tuesday, September 22.",
+          "summary": "The wait is finally over: the Petřín funicular is returning to service with a completely new look. The track has undergone a comprehensive overhaul, and the line will be served by two panoramic cars from the Swiss manufa",
+          "lines": [
+            "PID 布拉格交通"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "PID 布拉格官方交通局",
+          "updatedAt": "2026-09-16T08:47:39.000Z",
+          "link": "https://pid.cz/en/the-petrin-funicular-resumes-service-with-new-cabins-on-tuesday-september-22/"
+        },
+        {
+          "id": "gfG2PjZ8kxRV",
+          "title": "Travel to Kingdom Come: Deliverance Fanfest by Public Transport",
+          "summary": "On Saturday, 15 August 2026, fans from the Czech Republic and abroad will gather at Malešov Fortress for Kingdom Come: Deliverance Fanfest 2026. To make travelling to the event as convenient as possible, PID (Prague Inte",
+          "lines": [
+            "PID 布拉格交通"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "PID 布拉格官方交通局",
+          "updatedAt": "2026-07-31T09:06:54.000Z",
+          "link": "https://pid.cz/en/travel-to-kingdom-come-deliverance-fanfest-by-public-transport/"
+        },
+        {
+          "id": "KeeO1FX-bUZx",
+          "title": "All-door boarding – expansion to an additional 50 routes and transition to permanent status starting August 1, 2026.",
+          "summary": "Following the successful evaluation of a one-year trial run on PID suburban and regional bus routes, all-door boarding will become permanent on the existing 122 lines starting August 1, 2026, while simultaneously expandi",
+          "lines": [
+            "PID 布拉格交通"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "PID 布拉格官方交通局",
+          "updatedAt": "2026-06-17T10:59:04.000Z",
+          "link": "https://pid.cz/en/boarding-through-all/"
+        },
+        {
+          "id": "tnOgZh7PJko2",
+          "title": "At the 4th KCD Community Gathering with Rattay Tournament comfortably with PID",
+          "summary": "Fans of medieval adventures can use a special PID bus line to travel to the 4th KCD Community Gathering with Rattay Tournament on Saturday, 13th of June 2026. Special PID line 899 will provide direct transport service be",
+          "lines": [
+            "PID 布拉格交通"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "PID 布拉格官方交通局",
+          "updatedAt": "2026-06-09T10:57:26.000Z",
+          "link": "https://pid.cz/en/at-the-4th-kcd-community-gathering-with-rattay-tournament-comfortably-with-pid/"
+        },
+        {
+          "id": "IeV_pdo_z45Y",
+          "title": "Does your Lítačka card say “valid until 2020”? You need to replace it in 2026",
+          "summary": "From March 1, 2026, the first plastic Lítačka cards issued in 2016 will gradually expire. If a passenger has an original expiration date of 2020 on their card, they must exchange it for a new one during 2026. The change ",
+          "lines": [
+            "PID 布拉格交通"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "PID 布拉格官方交通局",
+          "updatedAt": "2026-02-27T09:58:04.000Z",
+          "link": "https://pid.cz/en/does-your-litacka-card-say-valid-until-2020-you-need-to-replace-it-in-2026/"
+        }
+      ]
+    },
+    "nuremberg": {
+      "statusLevel": "caution",
+      "statusLabelZh": "部分施工或輕微延誤",
+      "liveFeedNote": "DB 德鐵 IRIS 實時看板（Nürnberg Hbf）＋ VAG 市內捷運即時監測",
+      "stationName": "Nürnberg Hbf",
+      "departures": [
+        {
+          "id": "SQosTdlks6Jb",
+          "time": "18:04",
+          "line": "RE10",
+          "destination": "Würzburg Hbf",
+          "platform": "13",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "3gy7oD7MVGaU",
+          "time": "18:05",
+          "line": "RE38",
+          "destination": "Bamberg",
+          "platform": "20",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "ZRRsKIhkpPNg",
+          "time": "18:05",
+          "line": "ICE 502",
+          "destination": "Berlin Gesundbrunnen",
+          "platform": "6",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "cxDtzAcBP6sJ",
+          "time": "18:06",
+          "line": "S3",
+          "destination": "Neumarkt(Oberpf)",
+          "platform": "2",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "TzxDECvfDRaM",
+          "time": "18:08",
+          "line": "RB30",
+          "destination": "Neuhaus(Pegnitz)",
+          "platform": "17",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "Ai3hs8muL-aa",
+          "time": "18:08",
+          "line": "RE1",
+          "destination": "München Hbf",
+          "platform": "5 C-F",
+          "delayMin": 35,
+          "status": "delayed",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "PNh2fORD7zgY",
+          "time": "18:11",
+          "line": "S2",
+          "destination": "Roth",
+          "platform": "1",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "VjtoN7jHd_at",
+          "time": "18:11",
+          "line": "ag RE22",
+          "destination": "Regensburg Hbf",
+          "platform": "14",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "_lTJL3gbV53W",
+          "title": "ICE 1601 往 München Hbf（18:29）預計延誤 +18 分鐘",
+          "summary": "車站：Nürnberg Hbf｜月台：8",
+          "lines": [
+            "ICE 1601"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "DB 德鐵 IRIS 實時系統",
+          "updatedAt": "2026-12-06T16:57:32.537Z",
+          "link": "https://www.bahnhof.de/en/nuernberg-hbf/departure"
+        },
+        {
+          "id": "vTTSI5LVjmLf",
+          "title": "RE1 往 München Hbf（18:08）預計延誤 +35 分鐘",
+          "summary": "車站：Nürnberg Hbf｜月台：5 C-F",
+          "lines": [
+            "RE1"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "DB 德鐵 IRIS 實時系統",
+          "updatedAt": "2026-12-06T16:57:32.537Z",
+          "link": "https://www.bahnhof.de/en/nuernberg-hbf/departure"
+        },
+        {
+          "id": "ku7Y3DNWcfCJ",
+          "title": "紐倫堡市內 U-Bahn / 電車（Nürnberg Hbf）目前大致正常運作",
+          "summary": "即時監測 8 班由中央車站開出的市內列車與電車，均於 4 分鐘誤差內準點發車。",
+          "lines": [
+            "U1",
+            "U2",
+            "U3",
+            "VAG"
+          ],
+          "severity": "low",
+          "mode": "metro",
+          "source": "VAG / VGN 紐倫堡官方實時",
+          "updatedAt": "2026-12-06T16:57:33.632Z",
+          "link": "https://www.vgn.de/en/"
+        }
+      ]
+    },
+    "munich": {
+      "statusLevel": "disrupted",
+      "statusLabelZh": "多處延誤或班次異動",
+      "liveFeedNote": "MVG 官方 S-Bahn／U-Bahn 異常（含機場線 S1/S8）＋ DB 德鐵實時看板",
+      "stationName": "München Hbf",
+      "departures": [
+        {
+          "id": "vIYENn5X8198",
+          "time": "17:51",
+          "line": "ICE 782",
+          "destination": "Hamburg Hbf",
+          "platform": "20",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "QsYmHmJKgItW",
+          "time": "17:58",
+          "line": "RE1",
+          "destination": "Nürnberg Hbf",
+          "platform": "17",
+          "delayMin": 15,
+          "status": "delayed",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "S6KKP1SVw-bF",
+          "time": "18:03",
+          "line": "ARV RB87",
+          "destination": "Donauwörth",
+          "platform": "19",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "VDgaOZ-V3KMJ",
+          "time": "18:09",
+          "line": "EC 1219",
+          "destination": "Wien Hbf",
+          "platform": "13",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "PBS0NT8eIEjt",
+          "time": "18:10",
+          "line": "ARV RE72",
+          "destination": "Memmingen",
+          "platform": "28",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "YjvYWezhAlju",
+          "time": "18:15",
+          "line": "EC 213",
+          "destination": "Villach Hbf",
+          "platform": "15",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "pcy7eM-LF-8h",
+          "time": "18:19",
+          "line": "ICE 910",
+          "destination": "Köln Hbf",
+          "platform": "11",
+          "delayMin": 10,
+          "status": "delayed",
+          "operator": "DB 德鐵實時"
+        },
+        {
+          "id": "m6cwjF6XrjNZ",
+          "time": "18:25",
+          "line": "RB16",
+          "destination": "Treuchtlingen",
+          "platform": "21",
+          "delayMin": 0,
+          "status": "on-time",
+          "operator": "DB 德鐵實時"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "1vqH_7CQ6KWE",
+          "title": "RE1 往 Nürnberg Hbf（17:58）預計延誤 +15 分鐘",
+          "summary": "車站：München Hbf｜月台：17",
+          "lines": [
+            "RE1"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "DB 德鐵 IRIS 實時系統",
+          "updatedAt": "2026-12-06T16:57:32.568Z",
+          "link": "https://www.bahnhof.de/en/muenchen-hbf/departure"
+        },
+        {
+          "id": "4cXxDS8mAK9C",
+          "title": "Verspätungen und einzelne Ausfälle wegen einer Fahrzeugstörung",
+          "summary": "Liebe Fahrgäste, wegen einer Fahrzeugstörung kommt es auf der Linie U6 in Richtung Klinikum Großhadern derzeit zu Verspätungen und einzelnen Ausfällen. Bitte achten Sie auch auf Zugzielanzeigen und Lautsprecherdurchsagen",
+          "lines": [
+            "U6"
+          ],
+          "severity": "high",
+          "mode": "metro",
+          "source": "MVG 慕尼黑官方實時",
+          "updatedAt": "2026-12-06T16:55:00.000Z",
+          "link": "https://www.mvg.de/verbindungen.html"
+        },
+        {
+          "id": "F6ODuJ4JR7Yp",
+          "title": "Bauarbeiten am Bahnhof Laim (25. August 2026 bis voraussichtlich Mitte 2028)",
+          "summary": "Ab dem 25. August 2026 ist aufgrund von Bauarbeiten am Bahnhof Laim bis Mitte 2028 mit Änderungen bei den Fahrten in Richtung Münchner Innenstadt zu rechnen. Diese Änderungen betreffen ausschließlich die Fahrten in Richt",
+          "lines": [
+            "S3",
+            "S6",
+            "S8",
+            "S4"
+          ],
+          "severity": "high",
+          "mode": "rail",
+          "source": "MVG 實時（含機場線 S1/S8）",
+          "updatedAt": "2026-10-09T13:00:00.000Z",
+          "link": "https://www.mvg.de/verbindungen.html"
+        },
+        {
+          "id": "VZbOFo6rU15k",
+          "title": "Zugausfälle und Ersatzverkehr zwischen Oberschleißheim und Freising (Nacht 10./11.12.26)",
+          "summary": "Wegen Stellwerksbauarbeiten kommt es in der Nacht von Donnerstag, 10.12., auf Freitag, 11.12.2026, von 01:30 Uhr bis 03:30 Uhr bei der S1 zwischen Oberschleißheim und Freising zu Zugausfällen. Zwischen Oberschleißheim un",
+          "lines": [
+            "S1",
+            "S1"
+          ],
+          "severity": "high",
+          "mode": "rail",
+          "source": "MVG 實時（含機場線 S1/S8）",
+          "updatedAt": "2026-12-04T15:12:00.000Z",
+          "link": "https://www.mvg.de/verbindungen.html"
+        },
+        {
+          "id": "50SBSBjGsGUv",
+          "title": "Zugausfälle, Umleitungen und Ersatzverkehr zwischen Pasing und Ostbahnhof sowie Laim und Dachau (Nacht 06./07.12.2026)",
+          "summary": "Auf Grund von Bauarbeiten zur 2. Stammstrecke kommt es von Sonntag, 06.12.2026, 18:00 Uhr bis Montag, 07.12.2026, 04:40 Uhr zu umfangreichen Einschränkungen im S-Bahn-Verkehr. Betroffen sind insbesondere die Stammstrecke",
+          "lines": [
+            "S2",
+            "S2",
+            "S3",
+            "S3",
+            "S4"
+          ],
+          "severity": "high",
+          "mode": "rail",
+          "source": "MVG 實時（含機場線 S1/S8）",
+          "updatedAt": "2026-11-22T17:00:00.000Z",
+          "link": "https://www.mvg.de/verbindungen.html"
+        },
+        {
+          "id": "Y6-_QTYmU3Pe",
+          "title": "Zugausfälle, Umleitungen und Ersatzverkehr zwischen Pasing und Johanneskirchen (Nacht 10./11.12.2026)",
+          "summary": "Auf Grund von Stellwerksarbeiten auf der Stammstrecke kommt es von Donnerstag, 10.12.2026, 21:20 Uhr bis Freitag, 11.12.2026, 05:00 Uhr zu umfangreichen Einschränkungen im S-Bahn-Verkehr, insbesondere zwischen Ostbahnhof",
+          "lines": [
+            "S1",
+            "S1",
+            "S2",
+            "S2",
+            "S3"
+          ],
+          "severity": "high",
+          "mode": "rail",
+          "source": "MVG 實時（含機場線 S1/S8）",
+          "updatedAt": "2026-12-04T15:34:00.000Z",
+          "link": "https://www.mvg.de/verbindungen.html"
+        },
+        {
+          "id": "aJPq3ljMGMah",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: München Hbf Gl.5-10 - Budapest-Keleti",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:30.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        },
+        {
+          "id": "67G2M2Fx63rF",
+          "title": "ATTENTION: Peak travel day/journey is only guaranteed with a seat reservation: Budapest-Keleti - München Hbf",
+          "summary": "14.12.2025 - 12.12.2026 We are expecting a very high number of passengers on this train. The journey can therefore only be guaranteed with a seat reservation.",
+          "lines": [
+            "ÖBB 奧地利國鐵"
+          ],
+          "severity": "medium",
+          "mode": "rail",
+          "source": "ÖBB 官方鐵路通告 (EN)",
+          "updatedAt": "2026-12-01T09:55:01.000Z",
+          "link": "https://fahrplan.oebb.at/bin/help.exe/en?L=vs_scotty&tpl=showmap_external&"
+        }
+      ]
+    },
+    "dubai": {
+      "statusLevel": "caution",
+      "statusLabelZh": "部分施工或輕微延誤",
+      "liveFeedNote": "DXB 機場航班動態 ＋ RTA 杜拜地鐵與主要幹道即時交通",
+      "stationName": "DXB 杜拜國際機場 Terminal 3 / Dubai Metro",
+      "departures": [],
+      "alerts": [
+        {
+          "id": "co-nKlI5vd8l",
+          "title": "Flying from Dubai airport during Eid Al Etihad? RTA shares Metro timings and travel tips",
+          "summary": "即時交通動態來源：Gulf News",
+          "lines": [
+            "RTA / DXB"
+          ],
+          "severity": "low",
+          "mode": "airport",
+          "source": "Gulf News",
+          "updatedAt": "2026-12-02T05:31:23.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjVrenRkbGQxQ3AzekFSLXNEN2RVVm1fR1lsNXZRTjMxZnNqYVJNM016VURMMjFueDRSdFIzNFdrdHFkeExkUVlIUmhxeEM0Nk1rME5HX1dOQTVlQ2F4SC1kVDBlUzFkemZyRWYwVWdac0NUT1FKRC1XbGNCNUo2b3Zrd2pBVWdfWHFQQUFEcTNYSFdaTl9QalBWb0VFczNqWFNXS1JyQWUzVENPRUNaanF4U0s0MU1KSk9ERVZUaE96SVhsb1lGdmxR0gHcAUFVX3lxTE9OZE1HVmFrZ3NzUm5ZSFZJcjBTZ1lxM2E3Ym4tTHg2bVBDNm5CUG9WUlFkNGd2blc4X2JYNUFBLWhDZmJfdkZsUkJXUGVHOHQzXzU2a1ZYVzhyX25YLXMxZV9WMklXZ0tEWmVIcFZ0aG1QN2xHeVM2aW5TQ3MxYTZTZEpnLWs4WHlHTmhaUDZoZnB4RW53Z21hUWlYUEJLR1ZHTHpHdlI5dFYyLUJ5bmd3c0lVX3lTakRBSF9UbmpnSWliMTFER0hoaTktZmFINUlkd0puWkVfRmFhSXo?oc=5"
+        },
+        {
+          "id": "6RvcU8bU16kM",
+          "title": "No driver, dedicated tracks: Dubai launches four-week Glydways trial",
+          "summary": "即時交通動態來源：Gulf Business",
+          "lines": [
+            "RTA / DXB"
+          ],
+          "severity": "low",
+          "mode": "airport",
+          "source": "Gulf Business",
+          "updatedAt": "2026-10-11T07:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkR1cjY0dDVpWHdyY3VXbGxXdDdmQ2pGVWszbExvUk9LOU5QOXhiSzBKRnRuUUlfbWpJOFpSNFRDTGo0YVFMaktNZDRUWVE1aHpzanAyckREV19FZW1HejZtLU5xaS1ROUtjVFJmazQwZlprckx1aU9XRW9WdnhsOFJwbmdVYktTVmM2bTRGVnZ6UmFCR0d5RjB6YjZHNVduNXZyQUliRWZnWkk?oc=5"
+        },
+        {
+          "id": "hgqiwUFlS0Oh",
+          "title": "RTA renames this Dubai Metro station after Garmin",
+          "summary": "即時交通動態來源：Gulf Business",
+          "lines": [
+            "RTA / DXB"
+          ],
+          "severity": "low",
+          "mode": "airport",
+          "source": "Gulf Business",
+          "updatedAt": "2026-10-19T10:44:58.000Z",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzhqT2YyU1BrTTlEMnFqVGhsdWpfbTlYMUw1VU02TlpNWWhPQ3lqR0JRQkJEVG1rV0VOUUc2cHVSTmJVejUySTI2TXJ6TjNXeHBwSnNuaXQyWEoyelR0MkpPOWI4cEdPTXlJVWFBeFA1aDkydF9oSTY4cVZkUmNkcjk5M25TYlJzUTRMc29YTEJkUXhD?oc=5"
+        },
+        {
+          "id": "GhUbIB3Fb5og",
+          "title": "Dubai road closures this week for driverless taxi tests: Diversions, timings and travel tips",
+          "summary": "即時交通動態來源：Gulf News",
+          "lines": [
+            "RTA / DXB"
+          ],
+          "severity": "medium",
+          "mode": "airport",
+          "source": "Gulf News",
+          "updatedAt": "2026-10-26T07:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNDVnVFRpMElfUi16MkUtbDR6R3had2NPYllIb2FwRjFMM1p6Tk5ULWd2aUhNWHo3MlJkN0U0d2JzLTFCY2tZaUNhakNhcjIydDgyRjU2ZVQweWRpbkZHX3VMa3ExS0Q3OTVhZkgwZDJrTVF3ZGZoYkpzdldVZS1XWkRiRHdhOTJ0VUNnLWNycUVkYklqcHpGSE93bDdHd0dJVGwxWWU5cG85MGRrRWZGU0pVOXN5MGc1Y0Z1cHRxem9kRFI2S1pOdUVYZVU3Z9IB4AFBVV95cUxNTzJobk5hT3lkeGhQNWNUSm11bHVnVUhYN0ZybGhObU1FYV9oX2x2a29mNnhDSm81TW1sa0g1eURNY3UxWUh1d0RWX2g5RVZqR1Z3MzFmUFVQUklUdEt4YUNPNEthRE5kaW9JVVl2a0QzVEpWRVdfV2lCZG5DR2ZUbkt5Mlp3WjhSU08yb0VCeWdSc2FPclFnejkyRmVPbE1PWXZyaXh4ZlpMamhsc0ZEYUZJcFJUT1RsTVNhUy11V3gtdHUtNVpRSzJINTdjY2h6MG5ndVNOTGR5aVN0U2RfQw?oc=5"
+        },
+        {
+          "id": "NqM0oulX_PHu",
+          "title": "Joby Announces Beginning of Work on First Dubai Vertiport :: Joby Aero, Inc. (JOBY)",
+          "summary": "即時交通動態來源：Joby Aviation",
+          "lines": [
+            "RTA / DXB"
+          ],
+          "severity": "low",
+          "mode": "airport",
+          "source": "Joby Aviation",
+          "updatedAt": "2024-11-12T08:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeURWeHFvazhkMzFlcVVVbkgxVjhZbWVXeHZ6S2ptd0hWdE8yMmdOUE5yOGZKQ0V6U3k5QXBYdHYtU2hHbWp5SE1CSWtBS3JHRm8wUmRqcGh2c0ZCN1pxNy1NZVFyY3JlUFRzako0LURGUkxuNzlwa0R6cjNfeC1xZm1pSFZhYzdpWW5UVmRQVXM4RkVMOS1ST3ZRNVFhel8zWnl4TzF4Yjc5Q0VtUjJCMGdRelFzQ1hSODVUdnhKU00?oc=5"
+        }
+      ]
+    }
+  }
+}

@@ -3,14 +3,14 @@ import {
   Coins,
   Compass,
   Luggage,
-  Newspaper,
+  Radio,
   WifiOff,
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { FxTab } from './components/FxTab';
 import { Header } from './components/Header';
-import { NewsTab } from './components/NewsTab';
 import { OverviewTab } from './components/OverviewTab';
+import { TrafficTab } from './components/TrafficTab';
 import { TripTab } from './components/TripTab';
 import { WeatherTab } from './components/WeatherTab';
 import {
@@ -25,10 +25,10 @@ import {
   readCachedFxRates,
 } from './services/currencyService';
 import {
-  loadStaticNews,
-  readCachedNews,
-  refreshCityNewsLive,
-} from './services/newsService';
+  loadStaticTraffic,
+  readCachedTraffic,
+  refreshCityTrafficLive,
+} from './services/trafficService';
 import {
   fetchCityWeather,
   readCachedWeather,
@@ -38,9 +38,9 @@ import type {
   CityId,
   CityWeather,
   FxRatesData,
-  NewsDataset,
   TabId,
   ThemePreference,
+  TrafficDataset,
   TransportLeg,
 } from './types';
 
@@ -113,9 +113,9 @@ export function App() {
   );
   const [fxLoading, setFxLoading] = useState(false);
 
-  // News state
-  const [newsData, setNewsData] = useState<NewsDataset | null>(() => readCachedNews());
-  const [newsRefreshing, setNewsRefreshing] = useState(false);
+  // Live traffic & transit state
+  const [trafficData, setTrafficData] = useState<TrafficDataset | null>(() => readCachedTraffic());
+  const [trafficRefreshing, setTrafficRefreshing] = useState(false);
 
   // Editable transport legs, checklists, and personal notes
   const [legs, setLegs] = useState<TransportLeg[]>(() =>
@@ -194,7 +194,7 @@ export function App() {
     };
   }, [activeCityId]);
 
-  // Load FX rates & static GitHub Actions news on initial mount
+  // Load FX rates & synced official traffic data on initial mount
   const loadFx = useCallback(async (force = false) => {
     setFxLoading(true);
     try {
@@ -210,48 +210,28 @@ export function App() {
     fetchFxRates(false).then(({ data }) => {
       if (!cancelled) setFxRates(data);
     });
-    loadStaticNews().then((ds) => {
-      if (!cancelled && ds) setNewsData(ds);
+    loadStaticTraffic(false).then((ds) => {
+      if (!cancelled && ds) setTrafficData(ds);
     });
     return () => {
       cancelled = true;
     };
   }, []);
 
-  const handleLiveRefreshNews = useCallback(async () => {
-    setNewsRefreshing(true);
+  const handleLiveRefreshTraffic = useCallback(async () => {
+    setTrafficRefreshing(true);
     try {
-      const freshItems = await refreshCityNewsLive(activeCityId);
-      if (freshItems.length > 0) {
-        setNewsData((prev) => {
-          const baseCities = prev?.cities ?? ({} as NewsDataset['cities']);
-          const next: NewsDataset = {
-            updatedAt: new Date().toISOString(),
-            source: 'live-proxy',
-            cities: { ...baseCities, [activeCityId]: freshItems },
-          };
-          try {
-            localStorage.setItem('td_news_dataset_v1', JSON.stringify(next));
-          } catch {
-            // Ignore quota errors
-          }
-          return next;
-        });
-      } else {
-        const staticDs = await loadStaticNews();
-        if (staticDs) setNewsData(staticDs);
-      }
+      const updated = await refreshCityTrafficLive(activeCityId, trafficData);
+      if (updated) setTrafficData(updated);
     } finally {
-      setNewsRefreshing(false);
+      setTrafficRefreshing(false);
     }
-  }, [activeCityId]);
+  }, [activeCityId, trafficData]);
 
   const handleRefreshAll = () => {
     void loadWeatherForCity(activeCityId, true);
     void loadFx(true);
-    if (activeTab === 'news') {
-      void handleLiveRefreshNews();
-    }
+    void handleLiveRefreshTraffic();
   };
 
   const handleCycleTheme = () => {
@@ -326,19 +306,19 @@ export function App() {
   };
 
   const activeWeather = weatherMap[activeCityId] ?? null;
-  const activeNews = newsData?.cities?.[activeCityId] ?? [];
-  const newsSourceLabel =
-    newsData?.source === 'live-proxy'
-      ? '即時代理更新'
-      : newsData?.source === 'github-actions'
-        ? '每 3 小時自動同步'
-        : '離線快取新聞';
+  const activeTraffic = trafficData?.cities?.[activeCityId] ?? null;
+  const trafficSourceLabel =
+    activeTraffic?.sourceLabel ??
+    (trafficData?.source === 'official-transit-sync'
+      ? '官方交通源每小時自動同步'
+      : '離線快取交通資訊');
+  const trafficUpdatedAt = activeTraffic?.updatedAt ?? trafficData?.updatedAt ?? null;
 
   const navItems: { id: TabId; label: string; icon: typeof Compass }[] = [
     { id: 'overview', label: '總覽', icon: Compass },
     { id: 'weather', label: '天氣', icon: CloudSun },
     { id: 'fx', label: '匯率', icon: Coins },
-    { id: 'news', label: '新聞', icon: Newspaper },
+    { id: 'traffic', label: '交通', icon: Radio },
     { id: 'trip', label: '行程', icon: Luggage },
   ];
 
@@ -352,7 +332,7 @@ export function App() {
         onSelectCity={(id) => setActiveCityId(id)}
         themePref={themePref}
         onCycleTheme={handleCycleTheme}
-        isRefreshing={weatherLoading || fxLoading || newsRefreshing}
+        isRefreshing={weatherLoading || fxLoading || trafficRefreshing}
         onRefreshAll={handleRefreshAll}
       />
 
@@ -360,7 +340,7 @@ export function App() {
         {!isOnline && (
           <div className="offline-banner" role="status">
             <WifiOff size={15} />
-            <span>目前為離線模式（飛行／火車無訊號），正顯示最近快取的天氣、匯率與行程。</span>
+            <span>目前為離線模式（飛行／火車無訊號），正顯示最近快取的天氣、匯率與交通資訊。</span>
           </div>
         )}
 
@@ -370,7 +350,7 @@ export function App() {
             weather={activeWeather}
             weatherLoading={weatherLoading}
             fxRates={fxRates}
-            cityNews={activeNews}
+            cityTraffic={activeTraffic}
             legs={legs}
             todayDateStr={todayDateStr}
             onNavigateTab={handleNavigateTab}
@@ -397,14 +377,15 @@ export function App() {
           />
         )}
 
-        {activeTab === 'news' && (
-          <NewsTab
+        {activeTab === 'traffic' && (
+          <TrafficTab
+            key={activeCity.id}
             city={activeCity}
-            items={activeNews}
-            updatedAt={newsData?.updatedAt ?? null}
-            sourceLabel={newsSourceLabel}
-            refreshing={newsRefreshing}
-            onLiveRefresh={() => void handleLiveRefreshNews()}
+            traffic={activeTraffic}
+            updatedAt={trafficUpdatedAt}
+            sourceLabel={trafficSourceLabel}
+            refreshing={trafficRefreshing}
+            onLiveRefresh={() => void handleLiveRefreshTraffic()}
           />
         )}
 

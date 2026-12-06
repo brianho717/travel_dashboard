@@ -1364,3 +1364,169 @@ a {
   background: var(--border-subtle);
   margin: 4px 0;
 }
+
+/* Live Traffic & Station Departure Board */
+.traffic-status-box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--bg-surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.traffic-status-box.status-normal {
+  background: var(--accent-primary-soft);
+}
+
+.traffic-status-box.status-caution {
+  background: var(--accent-warm-soft);
+}
+
+.traffic-status-box.status-disrupted {
+  background: var(--accent-alert-soft);
+}
+
+.traffic-status-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.traffic-status-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+}
+
+.traffic-status-box.status-normal .traffic-status-heading {
+  color: var(--accent-primary);
+}
+
+.traffic-status-box.status-caution .traffic-status-heading {
+  color: var(--accent-warm);
+}
+
+.traffic-status-box.status-disrupted .traffic-status-heading {
+  color: var(--accent-alert);
+}
+
+.traffic-status-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.traffic-map-cta {
+  margin-top: 10px;
+  padding: 11px 14px;
+  border-radius: 13px;
+  background: var(--accent-primary);
+  color: hsl(40, 30%, 98%);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: opacity 0.15s ease, transform 0.14s ease;
+}
+
+[data-theme='dark'] .traffic-map-cta {
+  color: hsl(214, 26%, 9%);
+}
+
+.traffic-map-cta:active {
+  transform: scale(0.99);
+}
+
+.departure-board {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.departure-row {
+  display: grid;
+  grid-template-columns: 62px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--bg-surface-subtle);
+}
+
+.dep-time-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.dep-plat {
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.dep-main-col {
+  min-width: 0;
+}
+
+.dep-line-dest {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.dep-line-chip {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.dep-dest {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dep-status-col {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.dep-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.dep-badge.ok {
+  background: var(--accent-primary-soft);
+  color: var(--accent-primary);
+}
+
+.dep-badge.delayed {
+  background: var(--accent-warm-soft);
+  color: var(--accent-warm);
+}
+
+.dep-badge.cancelled {
+  background: var(--accent-alert-soft);
+  color: var(--accent-alert);
+}

@@ -1,7 +1,7 @@
 {
   "name": "中歐・杜拜冬日旅伴",
   "short_name": "冬日旅伴",
-  "description": "12月9日至20日中歐與杜拜即時天氣、港幣匯率、當地新聞與行程追蹤儀表板",
+  "description": "12月9日至20日中歐與杜拜即時天氣、港幣匯率、實時交通與行程追蹤儀表板",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

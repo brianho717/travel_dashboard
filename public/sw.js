@@ -1,5 +1,5 @@
-const CACHE_NAME = 'winter-travel-dashboard-v1';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './data/news.json'];
+const CACHE_NAME = 'winter-travel-dashboard-v2';
+const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './data/traffic.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -23,13 +23,13 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   const isDynamicData =
-    url.pathname.endsWith('/data/news.json') ||
+    url.pathname.endsWith('/data/traffic.json') ||
     url.hostname.includes('open-meteo.com') ||
     url.hostname.includes('er-api.com') ||
-    url.hostname.includes('jsdelivr.net');
+    url.hostname.includes('jsdelivr.net') ||
+    url.hostname.includes('iris.noncd.db.de');
 
   if (isDynamicData) {
-    // Network-first with offline cache fallback for live weather, FX, and news.
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -44,7 +44,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Same-origin static assets: stale-while-revalidate for fast offline loads.
   if (url.origin === self.location.origin) {
     event.respondWith(
       caches.match(request).then((cached) => {

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "fetch-news": "node scripts/fetch-news.mjs",
+    "fetch-traffic": "node scripts/fetch-traffic.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

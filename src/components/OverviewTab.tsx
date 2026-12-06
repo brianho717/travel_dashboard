@@ -1,12 +1,14 @@
 import {
+  AlertTriangle,
   ArrowRight,
   Bus,
+  CheckCircle2,
   ChevronRight,
   Coins,
   ExternalLink,
   MapPin,
-  Newspaper,
   Plane,
+  Radio,
   Sparkles,
   Sunrise,
   Sunset,
@@ -16,9 +18,9 @@ import { CURRENCY_META } from '../data/tripData';
 import { describeWeatherCode, getOutfitAdvice } from '../services/weatherService';
 import type {
   CityConfig,
+  CityTrafficData,
   CityWeather,
   FxRatesData,
-  NewsItem,
   TabId,
   TransportLeg,
 } from '../types';
@@ -29,7 +31,7 @@ interface OverviewTabProps {
   weather: CityWeather | null;
   weatherLoading: boolean;
   fxRates: FxRatesData;
-  cityNews: NewsItem[];
+  cityTraffic: CityTrafficData | null;
   legs: TransportLeg[];
   todayDateStr: string;
   onNavigateTab: (tab: TabId) => void;
@@ -74,7 +76,7 @@ export function OverviewTab({
   weather,
   weatherLoading,
   fxRates,
-  cityNews,
+  cityTraffic,
   legs,
   todayDateStr,
   onNavigateTab,
@@ -97,7 +99,6 @@ export function OverviewTab({
     ? computeDaylightProgress(todayDaily.sunrise, todayDaily.sunset, city.timezone)
     : 0;
 
-  // Pick the most relevant upcoming leg for this city (or overall next upcoming leg)
   const cityLegs = legs.filter((l) => l.cityId === city.id);
   const nextLeg =
     cityLegs.find((l) => l.date >= todayDateStr) ??
@@ -110,6 +111,7 @@ export function OverviewTab({
   const oneLocalInHkd = rate > 0 ? 1 / rate : 0;
 
   const staySummary = city.defaultStays.map((s) => s.label).join('・');
+  const trafficStatus = cityTraffic?.statusLevel ?? 'normal';
 
   return (
     <>
@@ -195,13 +197,117 @@ export function OverviewTab({
         )}
       </section>
 
+      {/* Live Local Traffic & Transit Snapshot */}
+      <section className="card" aria-label="當地實時交通情況摘要">
+        <div className="card-header">
+          <h2 className="card-title">
+            <Radio size={16} />
+            <span>{city.nameZh} 實時交通情況</span>
+          </h2>
+          <button
+            type="button"
+            className="link-action"
+            onClick={() => onNavigateTab('traffic')}
+          >
+            詳細路況 <ChevronRight size={14} />
+          </button>
+        </div>
+
+        <div className={`traffic-status-box status-${trafficStatus}`} style={{ marginBottom: 10 }}>
+          <div className="traffic-status-top">
+            <span className="traffic-status-heading">
+              {trafficStatus === 'normal' ? (
+                <CheckCircle2 size={16} />
+              ) : (
+                <AlertTriangle size={16} />
+              )}
+              <strong>{cityTraffic?.statusLabelZh ?? '載入實時交通中...'}</strong>
+            </span>
+            <a
+              href={city.liveMapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-chip"
+              style={{ padding: '4px 9px', fontSize: 11.5 }}
+            >
+              路況地圖 <ExternalLink size={11} />
+            </a>
+          </div>
+          {cityTraffic?.liveFeedNote && (
+            <p className="traffic-status-note">{cityTraffic.liveFeedNote}</p>
+          )}
+        </div>
+
+        {/* Show top 2 live departures if available, otherwise top 2 alerts */}
+        {cityTraffic && cityTraffic.departures.length > 0 && (
+          <div className="departure-board" style={{ marginBottom: cityTraffic.alerts.length > 0 ? 10 : 0 }}>
+            {cityTraffic.departures.slice(0, 2).map((dep) => (
+              <div key={dep.id} className="departure-row">
+                <div className="dep-time-col mono">
+                  <strong>{dep.time}</strong>
+                  <span className="dep-plat">月台 {dep.platform}</span>
+                </div>
+                <div className="dep-main-col">
+                  <div className="dep-line-dest">
+                    <span className="dep-line-chip mono">{dep.line}</span>
+                    <span className="dep-dest">{dep.destination}</span>
+                  </div>
+                </div>
+                <div className="dep-status-col">
+                  {dep.status === 'cancelled' ? (
+                    <span className="dep-badge cancelled">取消</span>
+                  ) : dep.delayMin >= 4 ? (
+                    <span className="dep-badge delayed mono">+{dep.delayMin}分</span>
+                  ) : (
+                    <span className="dep-badge ok">準點</span>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {cityTraffic && cityTraffic.alerts.length > 0 && (
+          <div className="news-list">
+            {cityTraffic.alerts.slice(0, 2).map((alert, idx) => (
+              <a
+                key={`${city.id}-${alert.id}-${idx}`}
+                href={alert.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="news-item"
+              >
+                <div className="news-meta-top">
+                  <div className="news-badges">
+                    <span
+                      className={`badge ${
+                        alert.severity === 'high'
+                          ? 'badge-transit'
+                          : alert.severity === 'medium'
+                            ? 'badge-zh'
+                            : 'badge-travel'
+                      }`}
+                    >
+                      {alert.severity === 'high' ? '重要異動' : '交通通告'}
+                    </span>
+                    <span>{alert.source}</span>
+                  </div>
+                  <ExternalLink size={12} />
+                </div>
+                <h3 className="news-title">{alert.title}</h3>
+              </a>
+            ))}
+          </div>
+        )}
+      </section>
+
       {/* Next Transport Leg for this City */}
       {nextLeg && (
-        <section className="card" aria-label="交通班次追蹤">
+        <section className="card" aria-label="個人預訂班次追蹤">
           <div className="card-header">
             <h2 className="card-title">
               <LegModeIcon mode={nextLeg.mode} />
-              <span>{city.nameZh} 交通班次</span>
+              <span>{city.nameZh} 預訂班次</span>
             </h2>
             <button
               type="button"
@@ -313,51 +419,6 @@ export function OverviewTab({
             );
           })}
         </div>
-      </section>
-
-      {/* Top Local News Headlines */}
-      <section className="card" aria-label="當地即時新聞">
-        <div className="card-header">
-          <h2 className="card-title">
-            <Newspaper size={16} />
-            <span>{city.nameZh} 焦點新聞</span>
-          </h2>
-          <button
-            type="button"
-            className="link-action"
-            onClick={() => onNavigateTab('news')}
-          >
-            更多新聞 <ChevronRight size={14} />
-          </button>
-        </div>
-
-        {cityNews.length > 0 ? (
-          <div className="news-list">
-            {cityNews.slice(0, 3).map((item) => (
-              <a
-                key={item.id}
-                href={item.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="news-item"
-              >
-                <div className="news-meta-top">
-                  <div className="news-badges">
-                    <span className={`badge ${item.lang === 'zh' ? 'badge-zh' : 'badge-en'}`}>
-                      {item.lang === 'zh' ? '繁中' : 'EN'}
-                    </span>
-                    {item.category === 'transit' && <span className="badge badge-transit">交通・天氣</span>}
-                    <span>{item.source}</span>
-                  </div>
-                  <ExternalLink size={12} />
-                </div>
-                <h3 className="news-title">{item.title}</h3>
-              </a>
-            ))}
-          </div>
-        ) : (
-          <div className="empty-state">暫無預載新聞，請切換至「新聞」分頁即時更新。</div>
-        )}
       </section>
 
       {/* Christmas Market Quick Highlight */}

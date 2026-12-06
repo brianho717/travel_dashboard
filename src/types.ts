@@ -9,7 +9,7 @@ export type CityId =
 
 export type LocalCurrency = 'HUF' | 'EUR' | 'CZK' | 'AED';
 
-export type TabId = 'overview' | 'weather' | 'fx' | 'news' | 'trip';
+export type TabId = 'overview' | 'weather' | 'fx' | 'traffic' | 'trip';
 
 export type ThemePreference = 'system' | 'light' | 'dark';
 
@@ -19,10 +19,10 @@ export interface StayWindow {
   label: string;
 }
 
-export interface QuickLink {
+export interface TrafficQuickLink {
   label: string;
   url: string;
-  tag: 'news-zh' | 'news-en' | 'transit' | 'weather';
+  tag: 'map' | 'rail' | 'metro' | 'airport' | 'bus';
 }
 
 export interface CityCheatSheet {
@@ -60,7 +60,8 @@ export interface CityConfig {
   quickAmounts: { amount: number; label: string }[];
   defaultStays: StayWindow[];
   cheatSheet: CityCheatSheet;
-  quickLinks: QuickLink[];
+  trafficLinks: TrafficQuickLink[];
+  liveMapUrl: string;
   starterTodos: string[];
 }
 
@@ -130,20 +131,44 @@ export interface FxRatesData {
   rates: Record<LocalCurrency, number>; // 1 HKD = X LocalCurrency
 }
 
-export interface NewsItem {
+export interface DepartureEntry {
   id: string;
-  title: string;
-  link: string;
-  source: string;
-  publishedAt: string;
-  lang: 'zh' | 'en';
-  category: 'local' | 'transit' | 'travel';
+  time: string;
+  line: string;
+  destination: string;
+  platform: string;
+  delayMin: number;
+  status: 'on-time' | 'delayed' | 'cancelled';
+  operator: string;
 }
 
-export interface NewsDataset {
+export interface TrafficAlert {
+  id: string;
+  title: string;
+  summary: string;
+  lines: string[];
+  severity: 'high' | 'medium' | 'low';
+  mode: 'rail' | 'metro' | 'road' | 'airport';
+  source: string;
   updatedAt: string;
-  source: 'github-actions' | 'live-proxy' | 'fallback';
-  cities: Record<CityId, NewsItem[]>;
+  link: string;
+}
+
+export interface CityTrafficData {
+  statusLevel: 'normal' | 'caution' | 'disrupted';
+  statusLabelZh: string;
+  liveFeedNote: string;
+  stationName: string;
+  departures: DepartureEntry[];
+  alerts: TrafficAlert[];
+  sourceLabel?: string;
+  updatedAt?: string;
+}
+
+export interface TrafficDataset {
+  updatedAt: string;
+  source: 'official-transit-sync' | 'live-db-iris' | 'cache';
+  cities: Record<CityId, CityTrafficData>;
 }
 
 export interface ChecklistItem {
